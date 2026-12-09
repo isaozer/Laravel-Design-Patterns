@@ -1,0 +1,10 @@
+/vendor/
+.env
+.phpunit.cache/
+/storage/*.key
+/storage/logs/*.log
+/public/build/
+
+/database/*.sqlite
+/worktest.txt
+
